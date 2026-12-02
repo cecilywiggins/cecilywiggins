@@ -21,12 +21,7 @@ Why #1 matters most: the JD is about performance ads (hook rate, CTR, conversion
 Spec pack rules:
 - Label it "Spec ad. Not produced for or affiliated with WarriorBabe."
 - Do not use WarriorBabe's logo, footage, or claims about results or health outcomes. Use licensed stock or your own AI-generated footage and your own voiceover or script.
-- Product: Amazon item B088W7L534 (Cecily's pick). Product name, color and features: [TO CONFIRM — the page could not be loaded from this session].
-- Tone: comedy-led. All 3 hooks are humorous and test different comedy styles:
-  (a) Relatable pain point played for laughs (an exaggerated "this is me every morning" bit).
-  (b) Bold, deadpan on-screen text that undercuts the visual.
-  (c) UGC-style talking head with a surprise reveal of the product.
-- Pop of color: one bright accent color, taken from the product, used for text overlays, captions and end card.
+- Suggested hooks to test: (a) problem/pain-point opening, (b) bold on-screen text, (c) UGC-style talking head.
 - Show all 3 hooks side by side on one page so the reviewer sees iteration in one glance.
 
 Suggested site section: a "Paid Social / Ads" page or block with #1 first, then #2 and #3.
@@ -39,9 +34,9 @@ Hi WarriorBabe team,
 
 I'm a Los Angeles video editor and producer applying for the Video Editor, Paid Media Ads role. I edit short-form vertical video every week. At Dramella Studios I wrote, produced, and edited an eight-episode vertical drama series, and as Video Editor for the My Cup Is Full Podcast I cut long episodes into short clips for social.
 
-I also come from the marketing side. I hold the Meta Certified Digital Marketing Associate and Google AdWords certifications, and I have run paid social and A/B tests. [ONE REAL RESULT: e.g. "an ad I edited for X reached a Y% hook rate." Delete this sentence if you have no verified number.] My edits lead with comedy, because a laugh in the first two seconds is one of the fastest ways to stop a scroll. When footage falls short, I don't wait to be handed clips. I source stock, generate AI b-roll, and rework the script until the edit does its job.
+I also come from the marketing side. I hold the Meta Certified Digital Marketing Associate and Google AdWords certifications, and I have run paid social and A/B tests. [ONE REAL RESULT: e.g. "an ad I edited for X reached a Y% hook rate." Delete this sentence if you have no verified number.] When footage falls short, I don't wait to be handed clips. I source stock, generate AI b-roll, and rework the script until the edit does its job.
 
-To show how I'd approach your ads, I made a spec pack: one ad with three humorous hooks, delivered in 9:16, 1:1, and 16:9.
+To show how I'd approach your ads, I made a spec pack: one ad with three hooks, delivered in 9:16, 1:1, and 16:9.
 Spec ads: [SITE URL]/[PAGE]
 Portfolio: [SITE URL]
 
